@@ -42,3 +42,9 @@ wp-content/themes/twentytwentyfive/
 
 # Archivos de traducción (se generan automáticamente)
 wp-content/languages/
+
+wp-content/plugins/
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/themes/astra/
+wp-content/jetpack-waf/
