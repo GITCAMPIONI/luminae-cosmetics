@@ -1,0 +1,44 @@
+# WordPress core — se instala aparte, no se sube
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/xmlrpc.php
+/license.txt
+/readme.html
+
+# Configuración local con datos sensibles (BD, contraseñas)
+wp-config.php
+
+# Uploads — imágenes y archivos subidos por el usuario
+wp-content/uploads/
+
+# Caché
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup-db/
+
+# Logs
+*.log
+wp-content/debug.log
+
+# Plugins que no quieres trackear (opcional)
+# wp-content/plugins/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node si usas Sass/build tools
+node_modules/
+package-lock.json
+
+# Temas por defecto de WordPress (no son tuyos)
+wp-content/themes/twentytwentytwo/
+wp-content/themes/twentytwentythree/
+wp-content/themes/twentytwentyfour/
+wp-content/themes/twentytwentyfive/
+
+# Archivos de traducción (se generan automáticamente)
+wp-content/languages/
