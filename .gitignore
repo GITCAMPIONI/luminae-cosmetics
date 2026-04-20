@@ -47,4 +47,5 @@ wp-content/plugins/
 wp-content/uploads/
 wp-content/upgrade/
 wp-content/themes/astra/
-wp-content/jetpack-waf/
+wp-content/jetpack-waf/wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
