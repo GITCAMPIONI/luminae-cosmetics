@@ -49,3 +49,6 @@ wp-content/upgrade/
 wp-content/themes/astra/
 wp-content/jetpack-waf/wp-content/advanced-cache.php
 wp-content/wp-cache-config.php
+wp-content/ai1wm-backups/
+wp-content/backups-dup-lite/
+wp-content/jetpack-waf/
